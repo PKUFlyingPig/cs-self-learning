@@ -98,6 +98,7 @@
 - [sustech-application](https://sustech-application.com/#/grad-application/computer-science-and-engineering/README): 南方科技大学经验分享网。
 - [vim-adventures](https://vim-adventures.com/): 一款基于 vim 键盘快捷键的在线游戏。
 - [vimsnake](https://vimsnake.com/): 利用 vim 玩贪吃蛇。
+- [VimNinja](https://www.vimninja.com/): 在浏览器里的真实 Vim 编辑器中边学边练的交互式 Vim 课程，前 13 课免费且无需注册。
 - [keybr](https://www.keybr.com/): 学习盲打的网站。
 - [Awesome C++](https://cpp.libhunt.com/): 很棒的 C/C++ 框架、库、资源精选列表。
 - [HelloGitHub](https://hellogithub.com/): 分享 GitHub 上有趣、入门级的开源项目。

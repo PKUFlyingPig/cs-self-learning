@@ -99,6 +99,7 @@
 - [sustech-application](https://sustech-application.com/#/grad-application/computer-science-and-engineering/README): Southern University of Science and Technology experience sharing website.
 - [vim-adventures](https://vim-adventures.com/): An online game based on vim keyboard shortcuts.
 - [vimsnake](https://vimsnake.com/): Play the snake game using vim commands.
+- [VimNinja](https://www.vimninja.com/): Interactive Vim lessons you practise in a real Vim editor in the browser; the first 13 lessons are free with no sign-up.
 - [keybr](https://www.keybr.com/): A website for learning touch typing.
 - [Awesome C++](https://cpp.libhunt.com/): A curated list of awesome C/C++ frameworks, libraries, resources.
 - [HelloGitHub](https://hellogithub.com/): Shares interesting and beginner-friendly open-source projects on GitHub.
