@@ -367,7 +367,7 @@ For those with foundational knowledge, the next step would be to explore [MIT 6.
 
 With the explosive popularity of large language models, understanding the principles behind them is essential to staying at the forefront of the field. You can refer to my recommended [learning roadmap](./深度生成模型/roadmap.md) for a guided approach to studying this area.
 
-## Customize Your Course Map
+## <a id="yourmap">Customize Your Course Map</a>
 
 > Better to teach fishing than to give fish.
 
