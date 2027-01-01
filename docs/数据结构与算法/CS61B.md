@@ -24,7 +24,7 @@
 
 - 课程网站：[spring2024](https://sp24.datastructur.es/), [fall2023](https://fa23.datastructur.es/), [spring2023](https://sp23.datastructur.es/), [spring2021](https://sp21.datastructur.es/), [spring2018](https://sp18.datastructur.es/)
 - 课程视频：原版视频参见课程网站，B站有中文翻译搬运。
-- 课程教材：无
+- 课程教材：[CS61B Textbook](https://cs61b-2.gitbook.io/cs61b-textbook)（2024 年春季课程用书）
 - 课程作业：每年略有不同，18 年春季学期有 14 个 Lab，10 个 Homework以及 3 个 Project，具体要求详见课程网站。
 
 ## 资源汇总
